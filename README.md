@@ -39,3 +39,5 @@ Dyrits - https://github.com/Dyrits
 ## Dependency verification (November 2026)
 
 Use Node.js 26.13.0 LTS, `npm ci` and `npm run test:dependencies`. The Drizzle ORM/tooling update uses a compatible Neon client. Eight moderate development-tool findings remain. The Lambda HTTP adapter test covers the hello route, missing-route response and root response using a stub Neon query. It does not test a real database, migrations, generated SQL, AWS deployment or an existing hosted service. No deployment, removal or database migration command was run.
+
+A scoped esbuild override patches the deprecated Drizzle loader's nested development-server advisory. A fresh install, Lambda adapter smoke test and local PostgreSQL SQL generation from an isolated TypeScript schema pass. SQL files were generated only in a temporary directory, not applied to any database. Four moderate development-tool findings remain.

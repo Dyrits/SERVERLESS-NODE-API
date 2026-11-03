@@ -19,5 +19,10 @@
     "drizzle-kit": "^0.31.11",
     "neonctl": "^2.6.0",
     "serverless-offline": "^14.8.4"
+  },
+  "overrides": {
+    "@esbuild-kit/core-utils": {
+      "esbuild": "^0.25.12"
+    }
   }
 }
